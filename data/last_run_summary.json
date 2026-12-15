@@ -1,13 +1,13 @@
 {
   "success": true,
-  "date": "2026-12-14",
-  "captured_at": "2026-12-14T01:30:44.391001+00:00",
+  "date": "2026-12-15",
+  "captured_at": "2026-12-15T01:30:41.660223+00:00",
   "total_queries": 125,
   "failed_queries": 7,
   "success_queries": 118,
   "failure_ratio": 0.056,
-  "rising_keywords_today": 66,
-  "rising_keywords_total_history": 7643,
+  "rising_keywords_today": 64,
+  "rising_keywords_total_history": 7707,
   "timeframe": "now 1-d",
   "threshold": 500,
   "failure_threshold": 0.5
